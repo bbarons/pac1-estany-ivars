@@ -1,0 +1,36 @@
+.section {
+  padding: rem(40);
+  max-width: $max-width;
+  margin: 0 auto;
+
+  &__title {
+    margin-bottom: rem(20);
+    font-size: rem(28);
+    color: $color-primary;
+  }
+}
+
+.hero {
+  background: url('../images/img1.jpg') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+
+  &__title {
+    font-size: rem(42);
+  }
+
+  &__subtitle {
+    margin: rem(10) 0;
+  }
+}
+
+.footer {
+  background: $color-dark;
+  color: white;
+  text-align: center;
+  padding: rem(20);
+}
